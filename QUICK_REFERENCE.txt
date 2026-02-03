@@ -1,0 +1,153 @@
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│         PDF EDITOR - THAI & ENGLISH                         │
+│         Quick Reference Card                                │
+│         คู่มือใช้งานอย่างรวดเร็ว                             │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│  GETTING STARTED / เริ่มต้นใช้งาน                           │
+└─────────────────────────────────────────────────────────────┘
+
+1. Click extension icon (🔷) in Chrome toolbar
+   คลิกไอคอนส่วนขยายในแถบเครื่องมือ Chrome
+
+2. Click "Upload PDF" button
+   คลิกปุ่ม "Upload PDF"
+
+3. Select your PDF file
+   เลือกไฟล์ PDF ของคุณ
+
+4. Editor opens in new tab - ready to edit!
+   โปรแกรมแก้ไขจะเปิดในแท็บใหม่ - พร้อมแก้ไข!
+
+┌─────────────────────────────────────────────────────────────┐
+│  TOOLS / เครื่องมือ                                         │
+└─────────────────────────────────────────────────────────────┘
+
+🖱️  SELECT TOOL (เลือก)
+    • Navigate and browse the PDF
+    • Default tool
+
+✏️  TEXT TOOL (ข้อความ)
+    • Click anywhere to add text
+    • Type in Thai (ภาษาไทย) or English
+    • Adjust size and color first
+    • Click "Add Text" to place
+
+🎨  HIGHLIGHT TOOL (ไฮไลท์)
+    • Click and drag to highlight
+    • Choose color from picker
+    • Perfect for marking important text
+
+✍️  DRAW TOOL (วาด)
+    • Click and drag to draw
+    • Great for signatures
+    • Custom colors available
+
+┌─────────────────────────────────────────────────────────────┐
+│  CUSTOMIZATION / ปรับแต่ง                                    │
+└─────────────────────────────────────────────────────────────┘
+
+🎨  COLOR PICKER
+    • Change text/highlight/draw color
+    • Click the color box in toolbar
+
+📏  FONT SIZE
+    • Adjust text size (8-72)
+    • Change before adding text
+
+┌─────────────────────────────────────────────────────────────┐
+│  KEYBOARD SHORTCUTS / ทางลัด                                 │
+└─────────────────────────────────────────────────────────────┘
+
+⌘/Ctrl + Z          Undo (ย้อนกลับ)
+⌘/Ctrl + Shift + Z  Redo (ทำซ้ำ)
+⌘/Ctrl + S          Download PDF (ดาวน์โหลด)
+Esc                 Close modal (ปิดหน้าต่าง)
+
+┌─────────────────────────────────────────────────────────────┐
+│  PAGE NAVIGATION / การนำทาง                                  │
+└─────────────────────────────────────────────────────────────┘
+
+◀️  Previous Page (หน้าก่อนหน้า)
+    • Click left arrow at bottom
+
+▶️  Next Page (หน้าถัดไป)
+    • Click right arrow at bottom
+
+📄  Page Number (หมายเลขหน้า)
+    • Shows current page / total pages
+    • Example: 1 / 5
+
+┌─────────────────────────────────────────────────────────────┐
+│  SAVING YOUR WORK / บันทึกงาน                                │
+└─────────────────────────────────────────────────────────────┘
+
+💾  DOWNLOAD BUTTON
+    • Click "Download" in top-right
+    • PDF saves with "_edited" suffix
+    • All annotations are embedded
+
+⚠️  IMPORTANT: Changes are NOT saved until you download!
+    สำคัญ: การเปลี่ยนแปลงจะไม่ถูกบันทึกจนกว่าคุณจะดาวน์โหลด!
+
+┌─────────────────────────────────────────────────────────────┐
+│  TIPS & TRICKS / เคล็ดลับ                                    │
+└─────────────────────────────────────────────────────────────┘
+
+✅  Set color and size BEFORE adding text
+    ตั้งค่าสีและขนาดก่อนเพิ่มข้อความ
+
+✅  Use Undo if you make a mistake
+    ใช้ย้อนกลับถ้าทำผิดพลาด
+
+✅  Download frequently to save progress
+    ดาวน์โหลดบ่อยๆ เพื่อบันทึกความคืบหน้า
+
+✅  Thai text works everywhere - just type!
+    ข้อความภาษาไทยใช้ได้ทุกที่ - แค่พิมพ์!
+
+┌─────────────────────────────────────────────────────────────┐
+│  TROUBLESHOOTING / แก้ไขปัญหา                                │
+└─────────────────────────────────────────────────────────────┘
+
+❌  Thai text not showing?
+    → Check internet connection (fonts load online)
+    ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต
+
+❌  Can't add text?
+    → Make sure Text Tool is selected (blue)
+    ตรวจสอบว่าเลือกเครื่องมือข้อความ
+
+❌  Changes disappeared?
+    → Did you download the PDF?
+    คุณดาวน์โหลด PDF แล้วหรือยัง?
+
+❌  Extension not working?
+    → Reload extension in chrome://extensions/
+    โหลดส่วนขยายใหม่
+
+┌─────────────────────────────────────────────────────────────┐
+│  SUPPORT / การสนับสนุน                                       │
+└─────────────────────────────────────────────────────────────┘
+
+📖  Full Documentation: README.md
+    เอกสารฉบับเต็ม: README.md
+
+📦  Installation Guide: INSTALL.md
+    คู่มือการติดตั้ง: INSTALL.md
+
+🎨  Feature Demo: demo.html
+    สาธิตคุณสมบัติ: demo.html
+
+💬  Contact IT Administrator for help
+    ติดต่อผู้ดูแลระบบ IT เพื่อขอความช่วยเหลือ
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  Made with ❤️ for Thai staff                                │
+│  สร้างด้วยความรักสำหรับพนักงานไทย                            │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
