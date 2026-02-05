@@ -46,24 +46,50 @@ const undoBtn = document.getElementById('undoBtn');
 const redoBtn = document.getElementById('redoBtn');
 
 // Load PDF from storage
+console.log('Attempting to load PDF from storage...');
 chrome.storage.local.get(['pdfData', 'fileName'], async (result) => {
-    if (result.pdfData && result.fileName) {
-        fileNameEl.textContent = result.fileName;
+    console.log('Storage result:', result);
+
+    if (!result.pdfData || !result.fileName) {
+        console.error('No PDF data found in storage!');
+        alert('No PDF file found. Please go back and upload a PDF file.');
+        return;
+    }
+
+    console.log('PDF data found:', result.fileName, 'Size:', result.pdfData.length, 'bytes');
+    fileNameEl.textContent = result.fileName;
+
+    try {
         const uint8Array = new Uint8Array(result.pdfData);
-        loadPDF(uint8Array);
+        console.log('Created Uint8Array, size:', uint8Array.length);
+        await loadPDF(uint8Array);
+    } catch (error) {
+        console.error('Error converting PDF data:', error);
+        alert('Error loading PDF data: ' + error.message);
     }
 });
 
 // Load PDF
 async function loadPDF(data) {
+    console.log('loadPDF called with data size:', data.length);
+
     try {
+        console.log('Creating PDF.js loading task...');
         const loadingTask = pdfjsLib.getDocument({ data });
+
+        console.log('Waiting for PDF to load...');
         pdfDoc = await loadingTask.promise;
+
+        console.log('PDF loaded successfully! Pages:', pdfDoc.numPages);
         totalPagesEl.textContent = pdfDoc.numPages;
-        renderPage(currentPage);
+
+        console.log('Rendering first page...');
+        await renderPage(currentPage);
+        console.log('First page rendered successfully!');
     } catch (error) {
         console.error('Error loading PDF:', error);
-        alert('Error loading PDF. Please try again.');
+        console.error('Error details:', error.message, error.stack);
+        alert('Error loading PDF: ' + error.message + '\n\nPlease check the browser console for more details.');
     }
 }
 
